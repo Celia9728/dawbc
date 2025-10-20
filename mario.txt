@@ -1,3 +1,4 @@
 una linea de texto
 dos lineas de texto
-
+linea 3
+linea 4
